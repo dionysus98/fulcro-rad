@@ -22,7 +22,8 @@
 
            :clj-tests {:extra-paths ["src/test"]
                        :main-opts   ["-m" "kaocha.runner"]
-                       :extra-deps  {lambdaisland/kaocha {:mvn/version "1.91.1392"}}}
+                       :extra-deps  {lambdaisland/kaocha {:mvn/version "1.91.1392"}
+                                     clj-kondo/clj-kondo {:mvn/version "2026.04.15"}}}
 
            :dev       {:extra-paths ["src/dev" "resources"]
                        :extra-deps  {binaryage/devtools                              {:mvn/version "1.0.7"}
